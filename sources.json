@@ -1,21 +1,21 @@
 {
-  "version": "2.9.1",
+  "version": "2.10.0",
   "systems": {
     "x86_64-linux": {
       "filename": "kimi-code-linux-x64",
-      "hash": "sha256-I4aC0/66yQj+umd3wvw5P9u6fX3xc8Uy0qzI5NbYeu4="
+      "hash": "sha256-BlpBETtdf5F+Op1nMU0Lo2IPefz9my7SkHEpORgIOxQ="
     },
     "aarch64-linux": {
       "filename": "kimi-code-linux-arm64",
-      "hash": "sha256-hEgZzOpHnl36Tpa+TLp3yVj8lLEJ+mvUDNiDg3ZWcjY="
+      "hash": "sha256-5FzV73ygKnc8pTFHY1INHVXwJ0TLuVn05jIr9T8aqNk="
     },
     "x86_64-darwin": {
       "filename": "kimi-code-darwin-x64",
-      "hash": "sha256-yTI3TLatTv7/USaAbROCbj/Wvq+WyKf3SqSTMGo2mUg="
+      "hash": "sha256-pz0l9uXWS4O/qTP4qrTG8mZqu0URGpXF3J9RRjzM3+g="
     },
     "aarch64-darwin": {
       "filename": "kimi-code-darwin-arm64",
-      "hash": "sha256-aXoxDch4AhKljcEUUK6WaPK5FHZ8FIDWRzutEUZxeAw="
+      "hash": "sha256-eWiXIuXUGyPQX+xLVmEz6D86WjOnaKbCbvDuBFkwQ5E="
     }
   }
 }
